@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": [],
+
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
